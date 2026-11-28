@@ -2091,7 +2091,7 @@
   "title": "Shadow of the Colossus",
   "folder": "ports-ps2/celosia",
   "platform": "ps2",
-  "release_tag": "celosia-v1.0.0",
+  "release_tag": "celosia-v1.0.7",
   "asset": "celosia.zip",
   "screenshot": "celosia.screenshot.jpg",
   "genres": [
@@ -2103,10 +2103,18 @@
    "aarch64"
   ],
   "desc": "Port nativo da edição de PlayStation 2 para Linux ARM64 com OpenGL ES 3, baseado no projeto Celosia.",
-  "inst": "Coloque sua ISO americana SCUS-97472 v1.00 em celosia/gamedata/ e reserve 2,8 GB livres além da ISO.",
+  "inst": "Coloque sua ISO americana SCUS-97472 v1.00 em celosia/gamedata/ e reserve 2,8 GB livres além da ISO. Quem tem a 1.0.5 ou a 1.0.6 extrai o ZIP por cima, sem ISO e sem preparar de novo.",
   "note": "Testado no R36T/K36S com dArkOS4Clone e Mali-G31 em 640 × 480.",
+  "variants": [
+   {
+    "title": "Atualização para quem tem da 1.0.0 à 1.0.3",
+    "version": "1.0.7",
+    "release_tag": "celosia-v1.0.7",
+    "asset": "celosia-atualizar-1.0.0-a-1.0.3.zip"
+   }
+  ],
   "verification": {
-   "digest": "sha256:0a4078e271a7478ce78245023ee80b0ba0151e4ce3b52251ff711754b2cd2647",
+   "digest": "sha256:bf82a025fc77610f45ca5e28e7141c90e2cfe37fef13efc37fffdbfaa8e8ed8a",
    "tested_on": [
     {
      "device": "R36T / K36S (Mali-G31)",
@@ -2115,7 +2123,7 @@
    ]
   },
   "package_credits": {
-   "digest": "sha256:0a4078e271a7478ce78245023ee80b0ba0151e4ce3b52251ff711754b2cd2647",
+   "digest": "sha256:bf82a025fc77610f45ca5e28e7141c90e2cfe37fef13efc37fffdbfaa8e8ed8a",
    "notices": [
     "celosia/LICENSES/"
    ],
