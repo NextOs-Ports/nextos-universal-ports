@@ -113,7 +113,7 @@ const text = {
 
 const platforms = {
   android: "Android", ios: "iOS", switch: "Switch", gamecube: "GameCube", wii: "Wii",
-  ps2: "PlayStation 2", vita: "PS Vita", pc: "PC", web: "Web",
+  ps2: "PlayStation 2", psp: "PSP", vita: "PS Vita", pc: "PC", web: "Web",
 };
 const genres = {
   action: "Ação", adventure: "Aventura", arcade: "Arcade", casual: "Casual", platformer: "Plataforma",
@@ -128,12 +128,16 @@ const aliases = {
   "gow-collection-vita.zip": "gow gow1 gow2 god of war 1 god of war 2 kratos",
   "wind-waker-nextos.zip": "zelda wind waker tww",
   "gt4.zip": "gt4 gt 4 gran turismo",
+  "gow-psp-collection.zip": "gow god of war psp chains of olympus ghost of sparta kratos",
+  "final-fantasy-x.zip": "ffx ff10 final fantasy 10",
+  "devil-may-cry-3.zip": "dmc3 dmc 3 dante",
+  "persona4-golden.zip": "p4g persona 4",
   "twinsanity.zip": "crash bandicoot",
   "residentevil4-ios.zip": "re4 resident evil biohazard",
   "asm2.zip": "tasm2 homem aranha spider man 2",
   "acpirates.zip": "ac pirates assassins creed",
 };
-const platformAliases = { ios: "iphone ipad", ps2: "ps2 playstation2", vita: "vita psvita", gamecube: "gc ngc", switch: "nintendo switch", pc: "windows" };
+const platformAliases = { ios: "iphone ipad", ps2: "ps2 playstation2", psp: "psp playstation portable", vita: "vita psvita", gamecube: "gc ngc", switch: "nintendo switch", pc: "windows" };
 const pageSize = 12;
 const repo = "https://github.com/NextOs-Ports/nextos-universal-ports";
 const query = (selector) => document.querySelector(selector);

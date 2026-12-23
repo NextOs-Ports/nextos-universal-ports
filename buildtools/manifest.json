@@ -1247,7 +1247,7 @@
   "title": "God of War Collection",
   "folder": "ports-vita/gow-collection-vita",
   "platform": "vita",
-  "release_tag": "gow-collection-vita-v1.9.2",
+  "release_tag": "gow-collection-vita-v2.0.3",
   "asset": "gow-collection-vita.zip",
   "screenshot": "gow-collection-vita.capa.screenshot.jpg",
   "genres": [
@@ -1258,37 +1258,51 @@
    "armhf"
   ],
   "desc": "Port da coletânea de PS Vita com God of War I e II.",
-  "inst": "ZIP original da edição americana PCSA00126 01.00. Consulte o guia para os formatos e a licença da sua cópia.",
-  "note": "Prova física no R36T/K36S com dArkOS4Clone e Mali-G31.",
+  "inst": "ZIP original da edição americana PCSA00126 01.00. Requer driver Vulkan de 32 bits. Consulte o guia para os formatos e a licença da sua cópia.",
+  "note": "Prova física no R36S com ArchR e Mali-G31. A versão 1.9.2 (OpenGL ES) continua disponível para aparelhos sem Vulkan.",
   "verification": {
-   "digest": "sha256:9a1f93493d35b32cf66446d005a3a1221199733d269f4eb31412cddd7d77d688",
+   "digest": "sha256:35876957f3e7b2a71e875b7f6fbb71082dedda84fa06d480ce67d8b059b4795f",
    "tested_on": [
     {
-     "device": "R36T / K36S (Mali-G31)",
-     "firmware": "dArkOS4Clone"
+     "device": "R36S (Mali-G31)",
+     "firmware": "ArchR"
     }
    ]
   },
   "requirements": {
-   "glibc": "2.28"
+   "glibc": "2.28",
+   "libraries": [
+    "Vulkan 32 bits"
+   ]
   },
-  "requirements_digest": "sha256:9a1f93493d35b32cf66446d005a3a1221199733d269f4eb31412cddd7d77d688",
+  "requirements_digest": "sha256:35876957f3e7b2a71e875b7f6fbb71082dedda84fa06d480ce67d8b059b4795f",
   "package_credits": {
-   "digest": "sha256:9a1f93493d35b32cf66446d005a3a1221199733d269f4eb31412cddd7d77d688",
+   "digest": "sha256:35876957f3e7b2a71e875b7f6fbb71082dedda84fa06d480ce67d8b059b4795f",
    "notices": [
     "gow-collection-vita/LICENSES/",
     "gow-collection-vita/runtime/translations/CREDITOS.txt"
    ],
    "components": [
     "7-Zip",
+    "FFmpeg",
     "OpenSSL",
     "SPIRV-Cross",
     "SPIRV-Tools",
+    "glslang",
+    "libatrac9",
     "Vita3K",
     "VitaRT (luisxl15)"
    ]
   },
-  "screenshot_source": "provided-cover"
+  "screenshot_source": "provided-cover",
+  "variants": [
+   {
+    "title": "OpenGL ES",
+    "version": "1.9.2",
+    "release_tag": "gow-collection-vita-v1.9.2",
+    "asset": "gow-collection-vita.zip"
+   }
+  ]
  },
  {
   "key": "twinsanity",
@@ -1862,24 +1876,33 @@
   ],
   "portmaster": null,
   "desc": "Port de Mighty Morphin Power Rangers: Rita's Rewind para portáteis Linux.",
-  "release_tag": "ritas-rewind-v0.1.0",
+  "release_tag": "ritas-rewind-v0.1.3",
   "asset": "ritas-rewind.zip",
   "arch": [
    "aarch64"
   ],
   "inst": "Use a base e a atualização v458752 da sua cópia Switch. Consulte o guia para os arquivos exigidos e o tempo de preparo.",
-  "note": "O preparo inicial pode demorar várias horas.",
+  "note": "O preparo inicial pode demorar várias horas. Prova física no R36T/K36S com dArkOS4Clone.",
   "screenshot_source": "local",
   "steam_appid": 2816870,
   "requirements": {
    "glibc": "2.28"
   },
-  "requirements_digest": "sha256:cdf9cea0bd0c04f4d47d2d42832055001e4de5c3f60cc1de405b5c48915992a2",
+  "requirements_digest": "sha256:61c3f1b21a21589d9917012ed583dac49a3466adea91f935f2e64f794bb6235c",
   "package_credits": {
-   "digest": "sha256:cdf9cea0bd0c04f4d47d2d42832055001e4de5c3f60cc1de405b5c48915992a2",
+   "digest": "sha256:61c3f1b21a21589d9917012ed583dac49a3466adea91f935f2e64f794bb6235c",
    "notices": [
     "ritas-rewind/THIRD-PARTY-NOTICES.txt",
-    "ritas-rewind/licenses/"
+    "ritas-rewind/LICENSES/"
+   ]
+  },
+  "verification": {
+   "digest": "sha256:61c3f1b21a21589d9917012ed583dac49a3466adea91f935f2e64f794bb6235c",
+   "tested_on": [
+    {
+     "device": "R36T / K36S (Mali-G31)",
+     "firmware": "dArkOS4Clone"
+    }
    ]
   }
  },
@@ -2133,5 +2156,200 @@
     "SDL2"
    ]
   }
+ },
+ {
+  "key": "gow-psp-collection",
+  "title": "God of War Collection PSP",
+  "folder": "ports-psp/gow-psp-collection",
+  "platform": "psp",
+  "release_tag": "gow-psp-collection-v1.0.4",
+  "asset": "gow-psp-collection.zip",
+  "screenshot": "gow-psp-collection.screenshot.jpg",
+  "genres": [
+   "action"
+  ],
+  "portmaster": null,
+  "arch": [
+   "aarch64"
+  ],
+  "desc": "Chains of Olympus e Ghost of Sparta de PSP num port só, com seletor de jogo e vídeo por Vulkan.",
+  "inst": "Copie o disco de cada jogo, em ISO ou CHD, para gow-psp-collection/gamedata/: UCUS98653 1.00 e UCUS98737 2.00.",
+  "note": "Requer driver Vulkan. Confirmado no R36S com ArchR e dArkOS4Clone de kernel 5.10 e no H700 com Rocknix.",
+  "verification": {
+   "digest": "sha256:ca0c133a2eb68f2bc541d8ccfba253e7597ab8bc1d545f623eabc5ba9b1498ec",
+   "tested_on": [
+    {
+     "device": "R36S (Mali-G31)",
+     "firmware": "ArchR"
+    },
+    {
+     "device": "R36S (Mali-G31)",
+     "firmware": "dArkOS4Clone"
+    }
+   ]
+  },
+  "requirements": {
+   "glibc": "2.28",
+   "libraries": [
+    "Vulkan"
+   ]
+  },
+  "requirements_digest": "sha256:ca0c133a2eb68f2bc541d8ccfba253e7597ab8bc1d545f623eabc5ba9b1498ec",
+  "package_credits": {
+   "digest": "sha256:ca0c133a2eb68f2bc541d8ccfba253e7597ab8bc1d545f623eabc5ba9b1498ec",
+   "notices": [
+    "gow-psp-collection/LICENSES/"
+   ],
+   "components": [
+    "SDL3",
+    "OpenH264",
+    "libchdr"
+   ]
+  },
+  "screenshot_source": "local"
+ },
+ {
+  "key": "final-fantasy-x",
+  "title": "Final Fantasy X HD",
+  "folder": "ports-vita/final-fantasy-x",
+  "platform": "vita",
+  "release_tag": "final-fantasy-x-v1.0.3",
+  "asset": "final-fantasy-x.zip",
+  "screenshot": "final-fantasy-x.screenshot.jpg",
+  "genres": [
+   "rpg"
+  ],
+  "portmaster": null,
+  "arch": [
+   "armhf"
+  ],
+  "desc": "Port nativo de Final Fantasy X HD Remaster de PS Vita.",
+  "inst": "ZIP NoNpDrm/VitaShell da edição americana PCSE00293 01.00. Reserve 4,25 GB livres além do ZIP.",
+  "note": "Testado em portáteis RK3326 com Mali-G31 em 640 × 480. O preparo converte os shaders no aparelho.",
+  "verification": {
+   "digest": "sha256:eb2ee9075d97b01167b6c301f3ca16f9147833e73e161527e0a4c9590aa9d8f2",
+   "tested_on": [
+    {
+     "device": "R36S (Mali-G31)",
+     "firmware": "ArchR"
+    }
+   ]
+  },
+  "requirements": {
+   "glibc": "2.28",
+   "gles": 3.1
+  },
+  "requirements_digest": "sha256:eb2ee9075d97b01167b6c301f3ca16f9147833e73e161527e0a4c9590aa9d8f2",
+  "package_credits": {
+   "digest": "sha256:eb2ee9075d97b01167b6c301f3ca16f9147833e73e161527e0a4c9590aa9d8f2",
+   "notices": [
+    "final-fantasy-x/LICENSES/"
+   ],
+   "components": [
+    "OpenSSL",
+    "SPIRV-Cross",
+    "SPIRV-Tools",
+    "glslang",
+    "Vita3K"
+   ]
+  },
+  "screenshot_source": "local",
+  "steam_appid": 359870
+ },
+ {
+  "key": "persona4-golden",
+  "title": "Persona 4 Golden",
+  "folder": "ports-vita/persona4-golden",
+  "platform": "vita",
+  "release_tag": "persona4-golden-v1.1.1",
+  "asset": "persona4-golden.zip",
+  "screenshot": "persona4-golden.screenshot.jpg",
+  "genres": [
+   "rpg"
+  ],
+  "portmaster": null,
+  "arch": [
+   "armhf"
+  ],
+  "desc": "Port nativo de Persona 4 Golden de PS Vita, com traduções opcionais preparadas no aparelho.",
+  "inst": "ZIP NoNpDrm/VitaShell da edição americana PCSE00120 01.00. Reserve 3,7 GB livres além do ZIP.",
+  "note": "Prova física no R36T/K36S com dArkOS4Clone e Mali-G31.",
+  "verification": {
+   "digest": "sha256:c6f5a82b2ad4b7ef8ba888d159f63d2a6c59631d368bc18836fc00b13f4e17ef",
+   "tested_on": [
+    {
+     "device": "R36T / K36S (Mali-G31)",
+     "firmware": "dArkOS4Clone"
+    }
+   ]
+  },
+  "requirements": {
+   "glibc": "2.28",
+   "gles": 3.1
+  },
+  "requirements_digest": "sha256:c6f5a82b2ad4b7ef8ba888d159f63d2a6c59631d368bc18836fc00b13f4e17ef",
+  "package_credits": {
+   "digest": "sha256:c6f5a82b2ad4b7ef8ba888d159f63d2a6c59631d368bc18836fc00b13f4e17ef",
+   "notices": [
+    "persona4-golden/LICENSES/"
+   ],
+   "components": [
+    "FFmpeg",
+    "OpenSSL",
+    "SPIRV-Cross",
+    "SPIRV-Tools",
+    "glslang",
+    "Vita3K"
+   ]
+  },
+  "screenshot_source": "local",
+  "steam_appid": 1113000
+ },
+ {
+  "key": "devil-may-cry-3",
+  "title": "Devil May Cry 3",
+  "folder": "ports-pc/devil-may-cry-3",
+  "platform": "pc",
+  "release_tag": "devil-may-cry-3-v1.0.2",
+  "asset": "devil-may-cry-3.zip",
+  "screenshot": "devil-may-cry-3.screenshot.jpg",
+  "genres": [
+   "action"
+  ],
+  "portmaster": null,
+  "arch": [
+   "armhf"
+  ],
+  "desc": "Port de Devil May Cry 3 Special Edition, com menu de resolução, FPS, cheats e troca de estilo.",
+  "inst": "Pasta do seu Devil May Cry 3 Special Edition de PC 1.3.0 e o dmc3.vpk do port de PS Vita do papilenote. Reserve 5,2 GB livres.",
+  "note": "Prova física no R36T/K36S com dArkOS4Clone e Mali-G31.",
+  "verification": {
+   "digest": "sha256:778834fc4f58c5d6f38352937d6a511cd710d9b1621fd7457aacb3e8e689125b",
+   "tested_on": [
+    {
+     "device": "R36T / K36S (Mali-G31)",
+     "firmware": "dArkOS4Clone"
+    }
+   ]
+  },
+  "requirements": {
+   "glibc": "2.28",
+   "gles": 3
+  },
+  "requirements_digest": "sha256:778834fc4f58c5d6f38352937d6a511cd710d9b1621fd7457aacb3e8e689125b",
+  "package_credits": {
+   "digest": "sha256:778834fc4f58c5d6f38352937d6a511cd710d9b1621fd7457aacb3e8e689125b",
+   "notices": [
+    "devil-may-cry-3/LICENSES/"
+   ],
+   "components": [
+    "New Vitas (NVForever)",
+    "PL_MPEG",
+    "dmc3cheats",
+    "vita-ports (papilenote)"
+   ]
+  },
+  "screenshot_source": "placeholder",
+  "steam_appid": 6550
  }
 ]

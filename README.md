@@ -28,6 +28,7 @@ Busque pelo nome do jogo, filtre pela plataforma de origem ou pela arquitetura d
 | iOS | [ports-ios](ports-ios/) |
 | PlayStation Vita | [ports-vita](ports-vita/) |
 | PlayStation 2 | [ports-ps2](ports-ps2/) |
+| PSP | [ports-psp](ports-psp/) |
 | GameCube | [ports-gamecube](ports-gamecube/) |
 | Wii | [ports-wii](ports-wii/) |
 | Nintendo Switch | [ports-switch](ports-switch/) |
